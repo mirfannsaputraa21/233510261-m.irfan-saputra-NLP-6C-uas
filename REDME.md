@@ -258,24 +258,24 @@ Dalam proyek ini, LangSmith digunakan untuk memastikan transparansi dan keandala
 ## 📸 Screenshot
 
 ### 1. Tampilan Chatbot
-![tampilan utama ](gambar/tampilan_utama.png)
+![tampilan utama ](Gambar/tampilan_utama.png)
 
 ### 2. Keterangan Informasi
-![Keterangan Informasi ](gambar/keterangan_informasi.png)
+![Keterangan Informasi ](Gambar/keterangan_informasi.png)
 
 
 ### 3. cara kerja dan library
-![cara kerja dan library](gambar/cara_kerja_dan_Library.png)
+![cara kerja dan library](Gambar/cara_kerja_dan_Library.png)
 
 
 ### 4. contoh pertanyaan 
-![contoh_pertanyaan_dan_reset_chat ](gambar/contoh_pertanyaan_dan_reset_chat.png)
+![contoh_pertanyaan_dan_reset_chat ](Gambar/contoh_pertanyaan_dan_reset_chat.png)
 
 ### 5. contoh pertanyaan 
-![contoh_pertanyaan_dan_reset_chat ](gambar/contoh_pertanyaan_dan_reset_chat.png)
+![contoh_pertanyaan_dan_reset_chat ](Gambar/contoh_pertanyaan_dan_reset_chat.png)
 
 ### 6. implementasi pertanyaan seputar kosa kata
-![struktur_code ](gambar/pertanyaan_seputar_kosa_kata_dan_penjelasannya.png)
+![struktur_code ](Gambar/pertanyaan_seputar_kosa_kata_dan_penjelasannya.png)
 
 
 
