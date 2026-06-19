@@ -1,0 +1,1745 @@
+第１課
+No Kosakata Romaji Arti
+1 Saya
+わたし 私
+2 Anda
+あなた
+3 Orang itu/beliau
+あの ひと／あの かた あの人／あの方
+4 Saudara-bapak-ibu
+ーさん
+5 Akhiran untuk panggilan anak anak
+～ちゃん
+6 Orang
+～じん ～ひと
+7 Guru,dosen,pengajar
+せんせい 先生
+8 Guru,dosen
+きょうし 教師
+9 Pelajar
+がくせい 学生
+10 Karyawan perusahaan
+かいしゃいん 会社員
+11 Karyawan perusahaan (dipakai Bersama nama
+しゃいん 社員
+perusahaan)
+12 Karyawan bank
+ぎんこういん 銀行員
+13 Dokter
+いしゃ 医者
+14 Peneliti
+けんきゅうしゃ 研究者
+15 Universitas
+だいがく 大学
+16 Rumah sakit
+びょういん 病院
+17 Siapa
+だれ（どなた）
+18 --tahun
+～さい ～歳
+19 Berapa umurnya
+なんさい（おいくつ） 何歳
+20 Ya
+はい
+21 Tidak, bukan
+いいえ
+第２課
+1 Ini (benda dekat pembicara)
+これ
+2 Itu (benda dekat dengan lawan bicara)
+それ
+3 Itu (benda jauh dari pembicara dan lawan bicara)
+あれ
+4 Ini (benda dekat pembicara dan diikuti oleh kata benda)
+このー
+5 Itu (benda dekat dengan lawan bicara pembicara dan diikuti oleh
+そのー
+kata benda)
+6 Itu (bend jauh dari pembicara dan lawan bicara dan diikuti oleh
+あのー
+kata benda )
+7 Buku
+ほん 本
+8 kamus
+じしょ 辞書
+9 majalah
+ざっし 雑誌
+10 koran
+しんぶん 新聞
+11 Buku tulis, buku catatan
+ノート
+12 Buku agenda
+てちょう 手帳
+13 Kartu nama
+めいし 名刺
+14 Kartu
+カード
+15 Pensil
+えんぴつ 鉛筆
+16 Pulpen
+ボールペン
+17 Pensil isi ulang
+シャープペンシル
+18 Kunci
+かぎ
+19 Jam,arloji
+とけい 時計
+20 Payung
+かさ 傘
+21 Tas
+かばん
+22 TV
+テレビ
+23 Radio
+ラジオ
+24 Kamera
+カメラ
+25 Komputer
+コンピューター
+26 Mobil
+くるま 車
+27 Meja
+つくえ 机
+28 Kursi
+いす
+29 Coklat
+チョコレート
+30 Kopi
+コーヒー
+31 Oleh oleh
+お みやげ お 土産
+32 Bahasa inggris
+えいご 英語
+33 Bahasa jepang
+にほんご 日本語
+34 Bahasa
+ご 語
+35 Apa
+なん 何
+36 Begitu
+そう
+第３課
+1 Sini
+ここ
+2 situ
+そこ
+3 Sana
+あそこ
+4 Di mana
+どこ
+5
+こちら Sini (bentuk sopan dari ここ)
+6
+そちら Situ (bentuk sopan dari そちら)
+7
+あちら Sana (bentuk sopan dari あちら)
+8
+どちら Dimana (bentuk sopan dari どちら)
+9 Ruang kelas
+きょうしつ 教室
+10 Ruang makan,kantin
+しょくどう 食堂
+11 Kantor
+じむしょ 事務所
+12 Ruang rapat
+かいぎしつ 会議室
+13 Resepsionis
+うけつけ 受付
+14 Lobi
+ロビー ロビー
+15 Kamar
+へや 部屋
+16 Toilet
+トイレ（おてあらい） お手洗い
+17 Tangga
+かいだん 階段
+18 Lift
+エレベーター エレベーター
+19 Escalator
+エスカレーター エスカレーター
+20 Mesin penjual otomatis
+じどうはんばいき 自動販売機
+21 Telp
+でんわ 電話
+22 Negara
+くに 国
+23 Perusahaan
+かいしゃ 会社
+24 Rumah
+うち 家
+25 Sepatu
+くつ 靴
+26 Dasi
+ネクタイ ネクタイ
+27 Tempat jualan
+うりば 売り場
+28 Bawah tanah
+ちか 地下
+第４課
+No Kosakata Romaji Arti
+1 Bangun
+おきます 起きます
+2 Tidur
+ねます 寝ます
+3 Bekerja
+はたらきます 働きます
+4 Libur
+やすみます 休みます
+5 Belajar
+べんきょうします 勉強します
+6 Selesai
+おわります 終わります
+7 Departemen store
+デパート
+8 Bank
+ぎんこう 銀行
+9 Kantor pos
+ゆうびんきょく 郵便局
+10 Perpustakaan
+としょかん 図書館
+11 Gedung kesenian
+びじゅつかん 美術館
+12 Sekarang
+いま 今
+13 Jam
+―じ 一時
+14 Menit
+―ふん 一分
+15 Setengah
+はん 半
+16 Jam berapa
+なんじ 何時
+17 Berapa menit
+なんぷん 何分
+18 a.m
+ごぜん 午前
+19 p.m
+ごご 午後
+20 Pagi
+あさ 朝
+21 Siang
+ひる 昼
+22 Malam
+ばん（よる） 晩 （夜）
+23 Kemarin lusa
+おととい 一昨日
+24 Kemarin
+きのう 昨日
+25 Hari ini
+きょう 今日
+26 Besok
+あした 明日
+27 Besok lusa
+あさって 明後日
+28 Tadi pagi
+けさ 今朝
+29 Malam ini
+こんばん 今晩
+30 Istirahat
+やすみ 休み
+31 Istirahat siang
+ひるやすみ 昼休み
+32 Ujian
+しけん 試験
+33 Rapat
+かいぎ 会議
+34 Film
+えいが 映画
+35 Setiap pagi
+まいあさ 毎朝
+36 Setiap malam
+まいばん 毎晩
+37 Setiap hari
+まいにち 毎日
+38 Hari apa
+なんようび 何曜日
+39 Dari--------
+―から
+40 Sampai----------
+―まで
+第５課
+No Kosakata Romaji Arti
+1 Pergi
+いきます 行きます
+2 Datang
+きます 来ます
+3 Pulang
+かえります 帰ります
+4 Sekolah
+がっこう 学校
+5 Pasar swalayan
+スーパー
+6 Stasiun
+えき 駅
+7 Pesawat
+ひこうき 飛行機
+8 Kapal laut
+ふね 船
+9 Kereta listrik
+でんしゃ 電車
+10 Kereta bawah tanah
+ちかてつ 地下鉄
+11 Kereta super cepat
+しんかんせん 新幹線
+12 Bis
+バス
+13 Taksi
+タクシー
+14 Sepeda
+じてんしゃ 自転車
+15 Jalan kaki
+あるいて 歩いて
+16 Orang
+ひと 人
+17 Teman
+ともだち 友達
+18 Dia (lakilaki)
+かれ 彼
+19 Dia (perempuan)
+かのじょ 彼女
+20 Keluarga
+かぞく 家族
+21 Sendiri
+ひとりで 一人で
+22 Minggu kemarin
+せんしゅう 先週
+23 Minggu ini
+こんしゅう 今週
+24 Minggu depan
+らいしゅう 来週
+25 Bulan kemarin
+せんげつ 先月
+26 Bulan ini
+こんげつ 今月
+27 Bulan depan
+らいげつ 来月
+28 Tahun kemarin
+きょねん 去年
+29 Tahun ini
+ことし 今年
+30 Tahun depan
+らいねん 来年
+31 Tahun berapa
+なんねん 何年
+32 Bulan berapa
+なんがつ 何月
+33 Hari apa
+なんようび 何曜日
+34 Tanggal berapa
+なんにち 何日
+35 Kapan
+いつ
+36 Ulang tahun
+たんじょうび 誕生日
+37 Ya bbegitulah
+そうですね
+38 Terimakasih
+どうもありがとうございました
+39 Sama sama
+どういたしまして
+40 Selanjutnya
+つぎの 次の
+41 Ekspres
+きゅうこう 急行
+第６課
+No Kosakata Romaji Arti
+1 たべます
+食べます
+Makan
+2 のみます
+飲みます
+Minum
+3 すいます
+吸います
+Menghisap
+4 みます
+見ます
+Melihat
+5 ききます
+聞きます
+Mendengar
+6 よみます
+読みます
+Membaca
+7 かきます
+書きます
+Menulis
+8 かいます
+買います
+Membeli
+9 とります
+撮ります
+Mengambil [foto]
+10 あいます
+会います
+Bertemu
+11 ごはん Nasi
+12 パン Roti
+13 たまご
+卵
+Telur
+14 にく
+肉
+Daging
+15 さかな
+魚
+Ikan
+16 やさい
+野菜
+Sayur
+17 くだもの
+果物
+Buah buahan
+18 みず
+水
+Air
+19 おちゃ
+お茶
+The
+20 こうちゃ
+紅茶
+The hijau
+21 ぎゅうにゅう
+牛乳
+Susu sapi
+22 ジュース Jus
+23 ビール Bir
+24 お さけ
+お 酒
+Minuman keras jepang
+25 たばこ roko
+26 てがみ
+手紙
+Surat
+27 レポート Laporan
+28 しゃしん
+写真
+Foto
+29 ビデオ Video
+30 みせ
+店
+Toko
+31 にわ
+庭
+Halaman
+32 しゅくだい
+宿題
+Pekerjaan rumah
+33 テニス Tenis
+34 サッカー Sepakbola
+35 お はなみ
+お 花見
+Melihat bunga sakura
+36 なに
+何
+Apa
+37 いっしょに
+一緒に
+Bersama sama
+38 ちょっと Sebentar
+39 いつも Selalu
+40 わかりました
+分かりました
+Mengerti
+41 ときどき
+時々
+Kadang - kadang
+第７課
+No Kosakata Romaji Arti
+1 きります
+切ります
+Memotong
+2 おくります
+送ります
+Mengirim
+3 あげます Memberikan
+4 もらいます Menerima,mendapatkan
+5 かします
+貸します
+Meminjamkan
+6 かります
+借ります
+Meminjam
+7 おしえます
+教えます
+Mengajar/memberitahu
+8 ならいます
+習います
+Belajar
+9 かけます［でんわを Menelpon
+［電話をー］
+ー］
+10 て
+手
+Tangan
+11 はし Sumpit
+12 スプーン Sendok
+13 ナイフ Pisau
+14 フオーク Garpu
+15 はさみ Gunting
+16 パソコン Laptop/computer
+17 ケータイ Ponsel
+18 メール Email
+19 ねんがじょう
+年賀状
+Kartu tahun baru
+20 パンチ Pelubang kertas
+21 ホッチキス Stapler
+22 セロテープ Selotip
+23 けしゴム
+消しゴム
+Penghapus karet
+24 かみ
+紙
+Kertas
+25 はな
+花
+Bunga
+26 シャツ Kemeja
+27 プレゼント Hadiah
+28 にもつ
+荷物
+Barang
+29 おかね
+お金
+Uang
+30 きっぷ
+切符
+Karcis
+31 クリスマス Natal
+32 ちち
+父
+Bapak, Ayah
+33 はは
+母
+Ibu
+34 おとうさん
+お父さん
+Bapak (Bapak orang lain,dan digunakan untuk
+Bapak kandung sendiri ketika memanggilnya)
+35 おかあさん
+お母さん
+Ibu (ibu orang lain,dan digunakan untuk ibu
+kandung sendiri ketika memanggilnya)
+36 もう Sudah
+37 まだ Belum
+38 これから Mulai Dari sekarang
+39 ～すてきですね。 Bagusya / indahya
+第８課
+No Kosakata Romaji Arti
+1 ハンサム［な］ Tampan,gagah,ganteng
+2 きれい［な］ Cantik, bersih
+静か［な］
+3 しずか［な］ Sunyi, tenang
+4 にぎやか［な］ Ramai
+有名［な］
+5 ゆうめい［な］ Terkenal
+親切［な］
+6 しんせつ［な］ Baik hati
+元気［な］
+7 げんき［な］ Sehat
+暇［な］
+8 ひま［な］ Senggang
+便利［な］
+9 べんり［な］ Praktis
+10 すてき［な］ Bagus
+大きい
+11 おおきい Besar
+小さい
+12 ちいさい Kecil
+新しい
+13 あたらしい Baru
+古い
+14 ふるい Lama, usang
+15 いい（よい） Baik, bagus
+悪い
+16 わるい Buruk, jelek
+暑い、熱い
+17 あつい Panas
+寒い
+18 さむい Dingin (suhu cuaca)
+冷たい
+19 つめたい Dingin (suhu benda contoh es)
+難しい
+20 むずかしい Sulit, susah
+易しい
+21 やさしい Mudah, gampang
+高い
+22 たかい Mahal, tinggi
+安い
+23 やすい Murah
+低い
+24 ひくい Rendah
+25 おもしろい Menarik
+26 おいしい Enak
+忙しい
+27 いそがしい Sibuk
+楽しい
+28 たのしい Senang
+白い
+29 しろい Putih
+黒い
+30 くろい Hitam
+赤い
+31 あかい Merah
+青い
+32 あおい Biru
+桜
+33 さくら Bunga sakura
+山
+34 やま Gunung
+町
+35 まち Kota
+食べ物
+36 たべもの Makanan
+所
+37 ところ Tempat
+寮
+38 りょう Asrama
+生活
+39 せいかつ Kehidupan
+40 どう Bagaimana
+41 どんな Yang bagaimana
+42 とても Sangat
+43 あまり Kurang begitu
+第９課
+No Kosakata Kanji Arti
+1 Mengerti, paham
+わかります
+2 Ada, mempunyai
+あります
+3 Suka, gemar
+すき［な］ 好き［な］
+4 Benci, tidak suka
+きらい［な］ 嫌い［な］
+5 Pintar, pandai
+じょうず［な］ 上手［な］
+6 Tidak pandai
+へた［な］ 下手［な］
+7 Minuman
+のみもの 飲み物
+8 Masakan
+りょうり 料理
+9 Olahraga
+スポーツ
+10 Baseball
+やきゅう
+11 Dansa, menari
+ダンス
+12 Tamasya, wisata
+りょこう 旅行
+13 Musik
+おんがく 音楽
+14 Lagu
+うた 歌
+15 Klasik
+クラシック
+16 Jazz
+ジャズ
+17 Konser
+コンサート
+18 Karaoke
+カラオケ
+19 Drama tradisional jepang
+かぶき 歌舞伎
+20 Gambar
+え 絵
+21 Huruf
+じ 字
+22 Uang receh
+こまかいおかね こまかいお金
+23 Waktu
+じかん 時間
+24 Urusan
+ようじ 用事
+25 Janji
+やくそく 約束
+26 Kerja paruh waktu
+アルバイト
+27 Suami
+ごしゅじん ご主人
+28 Suami
+おっと／しゅじん 夫／主人
+29 Istri
+おくさん 奥さん
+30 Istri
+つま／かない 妻／家内
+31 Anak
+こども 子供
+32 Dengan baik
+よく
+33 Kira kira
+だいたい
+34 Sedikit
+すこし 少し
+35 Sama sekali
+ぜんぜん 全然
+36 Cepat
+はやく 早く
+37 Sayang sekali
+ざんねんです 残念です
+38 Tidak bisa/bagus ya?
+だめですか
+39 Maaf lain kali saja
+またこんどおねがいします
+40 Kenapa
+どうして
+第１０課
+No Kosakata Kanji Arti
+1 Ada (benda mati)
+あります
+2 Ada (benda hidup)
+います
+3 Berbagai macam
+いろいろ［な］
+4 Orang laki laki
+おとこのひと 男の人
+5 Orang perempuan
+おんなのひと 女の人
+6 Anak laik laki
+おとこのこ 男の子
+7 Anak perempuan
+おんなのこ 女の子
+8 Anjing
+いぬ 犬
+9 Kucing
+ねこ 猫
+10 Panda
+パンダ
+11 Kebun binatang
+ぞう 象
+12 Pohon
+き 木
+13 Barang
+もの 物
+14 Baterai
+でんち 電池
+15 Kotak
+はこ 箱
+16 Switch
+スイッチ
+17 Kulkas
+れいぞうこ 冷蔵庫
+18 Meja
+テーブル
+19 Tempat tidur
+ベッド
+20 Lemari
+たな 棚
+21 Pintu
+ドア
+22 Jendela
+まど 窓
+23 Kotak pos
+ポスト
+24 Bangunan
+ビル
+25 Toko 24 jam
+コンビニ
+26 Taman
+こうえん 公園
+27 Kedau kopi
+きっさてん 喫茶店
+28 Tempat naik/halte
+のりば 乗り場
+29 Propinsi
+けん 県
+30 Atas
+うえ 上
+31 Bawah
+した 下
+32 Depan
+まえ 前
+33 Belakang
+うしろ 後ろ
+34 Kanan
+みぎ 右
+35 Kiri
+ひだり 左
+36 Dalam
+なか 中
+37 Luar
+そと 外
+38 Sebelah
+となり 隣
+39 Dekat
+ちかく 近く
+40 Antara
+あいだ 間
+41 Paling bawah
+いちばんした 一番下
+第１１課
+No Kosakata Kanji Arti
+1 Ada (mempunyai anak)
+います［子供がー］
+2 Ada (berada di jepang)
+います［日本にー］
+3 Memerlukan waktu
+かかります
+4 Libur/istirahat
+やすみます 休みます
+5 Satu (untuk menghitung barang)
+ひとつ １つ
+6 Dua
+ふたつ ２つ
+7 Tiga
+みつ ３つ
+8 Empat
+よつ ４つ
+9 Lima
+いつつ ５つ
+10 Enam
+むっつ ６つ
+11 Tujuh
+ななつ ７つ
+12 Delapan
+やっつ ８つ
+13 Sembilan
+ここのつ ９つ
+14 Sepuluh
+とお １０
+15 Berapa
+いくつ
+16 Seorang
+ひとり １人
+17 Berdua
+ふたり ２人
+18 ………..orang
+～にん ー人
+19 ………..unit
+ーだい ー台
+20 ………..lembar
+ーまい ～枚
+21 …………kali
+ーかい ～回
+22 Apel
+りんご
+23 Jeruk
+みかん
+24 Sandwich
+サンドイッチ
+25 Kare
+カレー［ライス］
+26 Ice cream
+アイスクリーム
+27 Perangko
+きって 切手
+28 Kartu pos
+はがき
+29 Amplop
+ふうとう 封筒
+30 Orang tua
+りょうしん 両親
+31 Saudara
+きょうだい 兄弟
+32 Kakak laki laki
+あに 兄
+33 Kakak laki laki orang lain
+おにいさん お兄さん
+34 Kakak perempuan
+あね 姉
+35 Kakak perempuan orang lain
+おねえさん お姉さん
+36 Adik lakik laki
+おとうと 弟
+37 Adik laki laki orang lain
+おとうとさん 弟さん
+38 Adik perempuan
+いもうと 妹
+39 Adik perempuan orang lain
+いもうとさん 妹さん
+40 Luar negeri
+がいこく 外国
+41 Pelajar asing
+りゅうがくせい 留学生
+42 semua
+みんな 皆
+43 semuanya
+ぜんぶで 全部で
+第１２課
+No Kosakata Kanji Arti
+1 Mudah
+かんたん［な］ 簡単［な］
+2 Dekat
+ちかい 近い
+3 Jauh
+とおい 遠い
+4 Cepat
+はやい 早い、遠い
+5 Lambat
+おそい 遅い
+6 Banyak (orang)
+おおい 多い
+7 Sedikit (orang)
+すくない 少ない
+8 Hangat
+あたたかい 暖かい、温かい
+9 sejuk
+すずしい 涼しい
+10 Manis
+あまい 甘い
+11 Pedas
+からい 辛い
+12 Berat
+おもい 重い
+13 Ringan
+かるい 軽い
+14 Lebih baik kopi
+いい（コーヒーがー）
+15 Musim
+きせつ 季節
+16 Musim semi
+はる 春
+17 Musim panas
+なつ 夏
+18 Musim gugur
+あき 秋
+19 Musim dingin
+ふゆ 冬
+20 Cuaca
+てんき 天気
+21 Hujan
+あめ 雨
+22 Salju
+ゆき 雪
+23 Mendung
+くもり 曇り
+24 Hotel
+ホテル
+25 Bandara
+くうこう 空港
+26 Laut
+うみ 海
+27 Dunia
+せかい 世界
+28 Pesta
+パーティー
+29 Festival, perayaan
+まつり 祭り
+30 Daging babi
+ぶたにく 豚肉
+31 Daging ayam
+とりにく 鶏肉
+32 Daging sapi
+ぎゅうにく 牛肉
+33 Seni merangkai bunga
+いけばな 生け花
+34 Daun yang berubah warna jadi merah
+もみじ 紅葉
+35 Yang mana
+どちら
+36 Dua duanya, yang mana juga
+どちらも
+37 Paling
+いちばん
+38 Jauh lebih
+ずっと
+39 Untuk pertama kali
+はじめて
+40 Saya pulang
+ただいま
+41 Sudah pulang ya
+おかえりなさい
+42 Wah,banyak orang
+わあ、すごい人ですね
+43 Lelah
+つかれました 疲れました
+第１３課
+No Kosakata Kanji Arti
+1 Bermain
+あそびます 遊びます
+2 Berenang
+およぎます 泳ぎます
+3 Menjemput
+むかえます 迎えます
+4 Lelah/cape (melelahkan)
+つかれます 疲れます
+5 Menikah
+けっこんします 結婚します
+6 Belanja
+かいものします 買い物します
+7 Makan
+しょくじします 食事します
+8 Berjalan jalan ditaman
+さんぽします 散歩します
+9 Berat
+たいへん［な］ 大変［な］
+10 Ingin
+ほしい 欲しい
+11 Luas
+ひろい 広い
+12 Sempit
+せまい 狭い
+13 Kolam renang
+プール
+14 Sungai
+かわ 川
+15 Seni
+びじゅつ 美術
+16
+つり 釣り Pancing (つりをします:memancing)
+17 Ski
+スキ
+18 Akhir pekan
+しゅうまつ 週末
+19 Tahun baru
+お しょうがつ お 正月
+20 Kira kira
+～ごろ
+21 Sesuatu
+なにか 何か
+22 Suatu tempat
+どこか
+23 Haus (ketika menyatakan haus pergunakan
+のどがかわきます
+bentuk た)
+24 Lapar (ketika menyatakan lapar pergunakan
+おなかがすきます
+bentuk た)
+25 Ya mari
+そう しましょう
+26 Mau pesan apa?
+ご ちゅうもん は？ ご注文 は？
+27 Menu makanan
+ていしょく 定食
+28 Gyudon (udon sapi)
+ぎゅうどん 牛どん
+29 Tunggu sebentar
+［しょうしょう］お まち 少々 お 待ち く
+ください ださい
+30
+～で ございます Bentuk halus です
+31 Masing masing
+べつべつに 別々に
+32 Museum
+はくぶつかん 博物館
+33 Kuil
+じんじゃ 神社
+34 Masjid
+モスク
+35 Taman
+こうえん 公園
+36 Penjual sayuran
+やおや 八百屋
+37 Pos polisi
+こうばん 交番
+38 Kedutaan besar
+たいしかん 大使館
+39 Kantor imigrasi
+にゅうこくかんりきょく 入国管理局
+40 Kebun binatang
+どうぶつえん 動物園
+第１４課
+No Kosakata Kanji Arti
+1 Menyalakan, Memasang, Menghidupkan
+つけます Ⅱ
+2 Mematikan, memadamkan
+けしま Ｉ 消します
+3 Membuka
+あけます Ⅱ 開けます
+4 Menutup
+しめます Ⅱ 閉めます
+5 Buru – buru
+いそぎます Ｉ 急ぎます
+6 Menunggu
+まちます Ｉ 待ちます
+7 Membawa
+もちます Ｉ 持ちます
+8 Mengambil
+とります Ｉ 取ります
+9 Membantu
+てつだいます Ｉ 手伝います
+10 Memanggil
+よびます Ｉ 呼びます
+11 Berbicara
+はなします Ｉ 話します
+12 Memakai
+つかいます Ｉ 使います
+13 Menghentikan, Memarkir
+とめます Ⅱ 止めます
+14 Memperlihatkan
+みせます Ⅱ 見せます
+15 Memberitahukan
+おしえます Ⅱ 教えます
+16 Duduk
+すわります Ｉ 座ります
+17 Berdiri
+たちます Ｉ 立ちます
+18 Masuk
+はいります Ｉ 入ります
+19 Keluar
+でます Ⅱ 出ます
+20 Turun (hujan, salju)
+ふります Ｉ 降ります
+21 Memfoto copy
+コピーします Ⅲ
+22 Listrik
+でんき 電気
+23 AC
+エアコン
+24 Paspor
+パスポート
+25 Nama
+なまえ 名前
+26 Alamat
+じゅうしょ 住所
+27 Peta
+ちず 地図
+28 Garam
+しお 塩
+29 Gula
+さとう 砂糖
+30 Masalah, soal
+もんだい 問題
+31 Jawab
+こたえ 答え
+32 Cara baca
+よみかた 読み方
+33 Lurus (jalan)
+まっすぐ
+34 Perlahan
+ゆっくり
+35 Segera
+すぐ
+36 Lagi
+また
+37 Nanti
+あとで 後で
+38 Sedikit lagi
+もう すこし もう少し
+39 Minta dengan ini
+これでおねがいします これでお願いします
+40 Uang kembalian
+おつり お釣り
+第１５課
+No Kosakata Kanji Arti
+1 Meletakan, menaruh
+おきます I
+2 Membuat,Membangun
+つくります I 作ります
+3 Menjual
+うります I 売ります
+4 Mengetahui, Mengenal
+しります I 知ります
+5 Tinggal
+すみます I
+6 Meneliti
+けんきゅうします III 研究します
+7 Data, dokumen
+しりょう 資料
+8 Katalog
+カタログ
+9 Jadwal
+じこくひょう 時刻表
+10 Baju
+ふく 服
+11 Produk
+せいひん 製品
+12 Perangkat lunak
+ソフト
+13 Kamus elektronik
+でんしじしょ 電子辞書
+14 Ekonomi
+けいざい 経済
+15 Kantor walikota
+しゃくしょ
+16 SMA
+こうこう 高校
+17 Dokter gigi
+はいしゃ 歯医者
+18 Bujangan
+どくしん 独身
+19 Maaf
+すみません
+20 Semuanya, bapak2, ibu2,sekalian
+みなさん 皆さん
+21 Teringat
+おもいだします 思い出します
+22 Bentuk hormat dari imasu
+いらっしゃいます
+第１６課
+No Kosakata Kanji Arti
+1 naik
+のります I 乗ります
+2 Turun
+おります II 降ります
+3 Ganti
+のりかえます II 乗り換えます
+4 Mandi
+あびます II 浴びます
+5 Memasukan
+いれます II 入れます
+6 Mengeluarkan/mengirim/menyerahkan
+だします I 出します
+7 Mengeluarkan/mengambil uang
+おろします I 下おろします
+8 Masuk
+はいります I 入ります
+9 Keluar
+でます II 出ます
+10 Menekan (tombol)
+おします I 押します
+11 Minum
+のみます I 飲みます
+12 Mulai
+はじめます II 初めましす
+13 Mengunjungi
+けんがくします III 見学します
+14 Menelpon
+でんわします III 電話します
+15 Muda
+わかい 若い
+16 Panjang
+ながい 長い
+17 Pendek
+みじかい 短い
+18 Gelap
+くらい 暗い
+19 Terang
+あかるい 明るい
+20 Badan
+からだ 体
+21 Kepala
+あたま 頭
+22 Rambut
+かみ 髪
+23 Wajah
+かお 顔
+24 Mata
+め 目
+25 Telinga
+みみ 耳
+26 Hidung
+はな 鼻
+27 Mulut
+くち 口
+28 Gigi
+は 歯
+29 Perut
+おなか
+30 Kaki
+あし 足
+31 Punggung
+せ 背
+32 Hijau
+みどり 緑
+33 Dengan cara bagaimana
+どうやって
+34 Yang mana
+どの～
+35 Mana
+どれ
+36 Hebat ya
+すごいですね
+37 Tidak , belum memuaskan
+いいえ、まだまだです
+38 Mau Menarik uang?
+お ひきだしですか。 お引き出しですか
+39 Petama tama
+まず
+40 Selanjutnya
+つぎに 次に
+41 Jumlah Uang
+きんがく 金額
+42 Memastikan
+かくにん 確認
+43 Kuil Sinto
+じんじゃ 神社
+44 Nomor Satu
+－ばん －番
+45 Shower
+シャワー
+46 Pestipal Salju
+ゆきまつり 雪祭り
+47 No PIN
+あんしょうばんごう 暗証番号
+48 ATM
+キャッシュカード
+第１７課
+No Kosakata Kanji Arti
+1 Mengingat
+おぼえます II 覚えます
+2 Lupa
+わすれます II 忘れます
+3 Hilang
+なくします I
+4 Membayar
+はらいます I 払います
+5 Mengembalikan
+かえします I 返します
+6 Pergi keluar
+でかけます II 出かけます
+7 Buka (baju,sepatu dll)
+ぬぎます I
+8 Membawa pergi
+もっていきます I 持って行きます
+9 Membawa datang
+もってきます III 持って来ます
+10 Khawatir
+しんぱいします 心配します
+11 Lembur (kerja)
+ざんぎょうします 残業します
+12 Dinas
+しゅっちょうします 出張します
+13 Penting
+たいせつ［な］ 大切な
+14 Tidak apa apa, tidak masalah
+だいじょうぶ［な］ 大丈夫な
+15 Bahaya
+あぶない 危ない
+16 Dilarang merokok
+きんえん 禁煙
+17 [kesehatan] kartu asuransi
+［けんこう］ほけんしょう ［健康］保険証
+18 Demam
+ねつ 熱
+19 Sakit
+びょうき 病気
+20 Obat
+くすり 薬
+21 Mandi, kamar mandi
+［お］ふろ
+22 Baju, jaket
+うわぎ 上着
+23 Pakaian dalam
+したぎ 下着
+24 Sampai dengan (menyatakan batas waktu)
+～までに
+25 Oleh karena itu
+ですから
+26 Kenapa?/ada masalah?
+どうしましたか
+27 Kerongkongan
+のど
+28 [----] sakit
+［－が］いたいです ［－が］痛いです
+29 Angin
+かぜ 風
+30 Kemudian
+それから
+31 Semoga lekas sembuh
+おだいじに
+第１８課
+No Kosakata Kanji Arti
+1 Dapat, bisa , mampu,
+できます II
+2 Mencuci
+あらいます I 洗います
+3 Bermain (untuk bermain alat music senar dan
+ひきます I 弾きます
+piano)
+4 Menyanyi
+うたいます I 歌います
+5 Mengumpulkan
+あつめます II 集めます
+6 Membuang
+すてます II 捨てます
+7 Mengganti, menukar
+かえます II 換えます
+8 Menyetir
+うんてんします III 運転します
+9 Memesan
+よやくします III 予約します
+10 Piano
+ピアノ
+11 Meter
+メートル
+12 Uang tunai
+げんきん 現金
+13 Hobi
+しゅみ 趣味
+14 Catatan harian
+にっき 日記
+15 Berdoa
+おいのり お祈り
+16 Kepala seksi
+かちょう 課長
+17 Kepala bagian
+ぶちょう 部長
+18 Direktur utama
+しゃちょう 社長
+19 Binatang
+どうぶつ 動物
+20 Kuda
+うま 馬
+21 Internet
+インターネット
+22 Utama
+とくに 特に
+23 Masa (digunakan ketika kagum/terkejut)
+へえ
+24 Itu menarik ya
+それはおもしろいですね それは面白いです
+ね
+25 Jarang tidak mudah (diikuti bentuk negative)
+なかなか
+26 Benarkah?
+ほんとうですか 本当ですか
+27 Benar benar , mesti
+ぜひ
+28 Kampung halaman
+ふるさとう 古佐藤
+第１９課
+Kanji Kana Arti
+登ります のぼります
+1 Mendaki, panjat (I)
+泊まります とまります［ホテル］
+2 Tinggal, menginap [di sebuah hotel] (I)
+掃除します そうじします
+3 membersihkan (ruang) (III)
+洗濯します せんたくします
+4 Mencuci (pakaian) (III)
+練習します れんしゅうします
+5 Latihan (III)
+なります なります
+6 menjadi (I)
+眠い ねむい
+7 Ngantuk
+強い つよい
+8 Kuat
+弱い よわい
+9 Lemah
+調子がいい ちょうしがいい
+10 ada dlm keadaan baik
+調子が悪い ちょうしがわるい
+11 berada dalam kondisi buruk
+調子 ちょうし
+12 Kondisi
+ゴルフ ゴルフ
+13 Golf
+相撲 すもう
+14 gulat sumo
+パチンコ パチンコ
+15 permainan pinball/pachinko
+お茶 おちゃ
+16 Teh (sopan)
+日 ひ
+17 Hari, tanggal
+いちど いちど
+18 Sekali
+いちども いちども
+19 Sekali pun, tidak pernah ( negatif)
+だんだん だんだん
+20 Bertahap,semakin
+もうすぐ もうすぐ
+21 Segera,hampir
+おかげさまで おかげさまで
+22 Terima kasih. (berkat anda)
+乾杯 かんぱい
+23 Bersulang
+実は じつは
+24 sebenarnya, untuk mengatakan kebenaran
+ダイエット ダイエット
+25 Diet
+何回も なんかいも
+26 berkali-kali
+しかし しかし
+27 tapi, melainkan
+無理［な］ むり［な］
+28 mustahil, tidak mungkin
+体にいい からだにいい
+29 baik untuk kesehatan seseorang
+ケーキ ケーキ
+30 Kue
+第２０課
+Kanji Kana Arti
+要る いります［ビザが～］
+1 kebutuhan, membutuhkan [visa] (I)
+調べる しらべます
+2 memeriksa, menyelidiki (II)
+直す なおします
+3 perbaikan, memperbaiki
+修理する しゅうりします
+4 Perbaikan, service
+電話する でんわします
+5 Menelepon
+6 僕 ぼく Saya (setara infomal dari わ た し laki-laki)
+7 君 きみ Anda (setara informal あ な た laki-laki)
+8 ～君 ～くん Mr (setara informal ~ さ ん laki-laki)
+9 うん うん ya (setara informal は い)
+10 ううん ううん tidak ada (setara informal い い え)
+サラリーマン サラリーマン
+11 pekerja bergaji, pekerja kantor, salaryman
+言葉 ことば
+12 Kosa kata
+物価 ぶっか
+13 harga komoditas
+着物 きもの
+14 kimono (pakaian tradisional Jepang)
+ビサ ビザ
+15 Visa
+初め はじめ
+16 awal mula
+終わり おわり
+17 Tamat
+18 こっち こっち Sini, disini (setara informal こ ち ら)
+19 そっち そっち Disitu, tempat itu (setara informal そ ち ら)
+20 あっち あっち Disana (setara informal あ ち ら)
+21 どっち どっち yang mana(antara dua hal)setara informal どちら
+あの間 あのあいだ
+22 Ketika itu, saat itu
+皆で みんなで
+23 Bersama
+24 ～けど ～けど ~, Tapi (setara infomal dari が)
+国へ帰るの？ くにへかえるの？
+25 Apakah Anda akan kembali ke negara Anda?
+どうするの どうするの？
+26 Apa yang akan kamu lakukan?Mau bagaimana
+どうしよううかな どうしようかな。
+27 Apa yang harus saya lakukan?
+よかったら よかったら
+28 jika berkenan
+色々 いろいろ
+29 Berbagai
+第２１課
+Kanji Kana Arti
+思う おもいます
+1 Berpikir, saya kira (I)
+言う いいます
+2 Mengatakan, mengucapkan (I)
+足る たります
+3 cukup(II)
+勝つ かちます
+4 menang (I)
+負ける まけます
+5 kalah (II)
+ある あります
+6 Ada
+役に立ちます やくにたちます
+7 Berguna, bermanfaat (I)
+無駄な むだ［な］
+8 percuma
+不便［な］ ふべん［な］
+9 Tidak praktis
+同じ おなじ
+10 Sama
+凄い すごい
+11 hebat, besar (ekspresi keheranan, kekaguman)
+首相 しゅしょう
+12 Perdana Menteri
+大統領 だいとうりょう
+13 Presiden
+政治 せいじ
+14 Politik
+ニュース ニュース
+15 Berita
+16 スピーチ スピーチ pidato (~ を し ま す: berpidato)
+試合 しあい
+17 permainan, pertandingan
+アルバイト アルバイト
+18 kerja sampingan, paruh waktu
+意見 いけん
+19 Pendapat
+［お］話 ［お］はなし
+20 bicara, bercerita
+ユーモア ユーモア
+21 Kelucuan
+無駄 むだ
+22 Sia2, hambur
+デザイン デザイン
+23 Rancangan, design
+交通 こうつう
+24 transportasi, lalu lintas
+ラッシュ ラッシュ
+25 jam sibuk
+最近 さいきん
+26 Baru-baru ini, belakangan ini
+多分 たぶん
+27 Mungkin
+きっと きっと
+28 Pasti
+本当 ほんとうに
+29 Betulkah
+そんな そんなに
+30 tidak begitu banyak (digunakan dengan negatif)
+～について ～について
+31 tentang ~, mengenai ~
+しかたがない しかたがありません
+32 Tidak ada pilihan lain. Apa boleh buat
+暫くですね しばらくですね。
+33 Sejenak, beberapa saat
+でも飲みませんか ～でものみませんか
+34 Bagaimana minum ~ atau sesuatu?
+見ないと。。。。 みないと。。。。
+35 Aku harus menontonnya.
+勿論 もちろん
+36 tentu saja
+第２２課
+Kanji Kana Arti
+着ます きます［シャツを～］
+1 mengenakan [kemeja, dll] (II)
+はきます はきます［くつを～］
+2 memakai [sepatu, celana, dll] (I)
+がぶります がぶります[ぼうしを］
+3 mengenakan [topi, dll] (I)
+かけます かけます［めがねを］
+4 memakai [kacamata] (II)
+生まれます うまれます
+5 dilahirkan (II)
+コート コート
+6 mantel
+スーツ スーツ
+7 Sesuai, cocok
+セーター セーター
+8 Switer
+帽子 ぼうし
+9 Topi
+眼鏡 めがね
+10 Kacamata
+よく よく
+11 Sering
+おめでとうございま
+Ucapan selamat ulang tahun, pernikahan,Tahun
+す。 おめでとうございます。
+12 Baru, dll)
+13 こちら こちら ini (sopan setara こ れ)
+家賃 やちん
+14 rumah sewa
+うーん うーん
+15 Hmmm..
+ダイニングキチン ダイニングキチン
+16 dapur dengan area makan
+和室 わしつ
+17 Kamar bergaya Jepang
+押し入れ おしいれ
+18 Lemari gaya Jepang
+布団 ふとん
+19 Selimut
+アパート アパート
+20 Apartemen
+第２３課
+Kanji Kana Arti
+聞きます ききます［せんせいに
+1 Bertanya/mendengarkan [guru] (I)
+回します まわします
+2 memutar (I)
+引きます ひきます
+3 tarik (I)
+変えます かえます
+4 Perubahan,mengganti (II)
+触ります さわります
+5 menyentuh (I)
+出ます でます
+6 keluar (II)
+動きます うごきます
+7 bergerak, bekerja (I)
+歩きます あるきます
+8 Berjalan, jalan kaki (I)
+渡ります わたります［はしを～
+9 menyebrangi [jembatan] (I)
+気をつけます きをつけます［くるまに～］
+10 Hati-hati [awas mobil], perhatikan (II)
+引っ越しします ひっこしします
+11 Pindahan (rumah) (III)
+電気屋 でんきや
+12 Toko elektronik
+～屋 ～や
+13 Toko ~
+サイズ サイズ
+14 Ukuran
+音 おと
+15 Suara
+機械 きかい
+16 Mesin
+つまみ つまみ
+17 Kenop, handle
+18 故障 こしょう Rusak (~ し ま す: merusak)
+道 みち
+19 Jalan
+交差点 こうさてん
+20 Perempatan
+信号 しんごう
+21 Lampu lalu lintas
+角 かど
+22 Sudut
+橋 はし
+23 jembatan
+駐車場 ちゅうしゃじょう
+24 Parkir, parkir mobil
+ー目 ーめ
+25 Ke- (menunjukkan urutan)
+［お］正月 ［お］しょうがつ
+26 Hari Tahun Baru
+ごちそうさま［でし
+Terima kasih atas jamuannya (setelah makan atau
+た］。 ごちそうさま［でした］。
+27 minum)
+建物 たてもの
+28 Bangunan
+外国人登録証 がいこくじんとうろくしょう
+29 kartu pendaftaran orang asing
+第２４課
+Kanji Kana Arti
+くれます くれます
+1 Memberikan,melakukan untuk saya (II)
+連れて行きます つれていきます
+2 Pergi bersama (seseorang) (I)
+連れて来ます つれてきます
+3 Datang bersama (seseorang) (III)
+送ります おくります
+4 mengirim (I)
+紹介します しょうかいします
+5 memperkenalkan (III)
+案内します あんないします
+6 menunjukkan sekitar, menunjukkan jalan (III)
+説明します せつめいします
+7 menjelaskan (III)
+いれます いれます
+8 memasukan (II)
+おじいさん／おじいちゃ
+ん おじいさん／おじいちゃん
+9 kakek, orang tua
+おばあさん／おばあちゃ
+ん おばあさん／おばあちゃん
+10 nenek, wanita tua
+11 準備 じゅんび persiapan (~ し ま す: mempersiapkan)
+意味 いみ
+12 Arti , maksud
+［お］菓子 ［お］かし
+13 Kue, makanan ringan
+全部 ぜんぶ
+14 Semua
+自分で じぶんで
+15 Sendirian, diri sendiri
+ほかに ほかに
+16 Selain, yang lain
+ワゴン車 ワゴンしゃ
+17 Kendaraan wagon
+［お］弁当 ［お］べんとう
+18 Bekal makan siang
+第２５課
+Kanji Kana Arti
+考えます かんがえます
+1 berpikir, mempertimbangkan (II)
+着きます つきます［えきに～］
+2 tiba [di stasiun] (I)
+留学します りゅうがくします
+3 belajar di luar negeri (III)
+取ります とります［としを～］
+4 Mengambil (menjadi tua) (I)
+田舎 いなか
+5 pedesaan, kampung halaman
+大使館 たいしかん
+6 Kedutaan
+グループ グループ
+7 Kelompok, grup
+チャンス チャンス
+8 Kesempatan
+億 おく
+9 seratus juta
+もし［～たら］ もし［～たら］
+10 jika ~
+いくら［～でも］ いくら［～でも］
+11 Berapa pun ~, bahkan jika ~
+12 転勤 てんきん Transfer (~ し ま す: ditransfer ke kantor lain)
+13 こと こと hal, peduli (~ の こ と: hal tentang ~)
+一杯飲みましょう いっぱいのみましょう
+14 Mari kita bersama-sama minum.
+［いろいろ］お世話に ［いろいろ］おせわになりま Terima kasih untuk segalanya yang telah Anda
+lakukan untuk saya. Mohon maaf telah banyak
+なりました。 した。
+15 merepotkan
+頑張ります がんばります
+16 Semangat (I)
+どうぞお元気で。 どうぞおげんきで。
+17 Semoga berhasil. (ketika perpisahan panjang)
